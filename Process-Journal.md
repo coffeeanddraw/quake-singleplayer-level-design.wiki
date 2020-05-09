@@ -11,3 +11,10 @@ https://docs.google.com/drawings/d/1byCO-a5IW0ntqBLLEMcq2vvsIyuQj65_DLG6u5rsuUg/
 Made a pentagram shaped base, and played with full-bright colors. I may choose to design the area to be mostly dark with full-bright colors. 
 ### YouTube DevLog Update: 
 https://youtu.be/JOWs8c330po
+
+# 2020. 05. 07 
+
+### Level Design Update: 
+Added enemies, loots, and an explosion box. Multiple enemies now come at the player when the game starts. I will try to make the game a little easier during the next round of development because I kept dying during playtesting. 
+### YouTube Devlog Update: 
+https://youtu.be/1zL8w4yDkbM  
